@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="src/assets/pocketpal-dark-v2.png" alt="PocketPal AI logo" width="120" />
+<img src="src/assets/pocketpal-dark-v2.png" alt="ROMA AI mascot" width="120" />
 
-# PocketPal AI
+# ROMA AI
 
-**A private AI assistant that runs entirely on your phone.**
+**A Ukrainian-first, private AI assistant that runs entirely on your phone.**
 
 Chat with language models, give them a voice, and let them use tools — all on-device. No account, no cloud, no internet required.
 
@@ -29,9 +29,9 @@ Chat with language models, give them a voice, and let them use tools — all on-
 
 ---
 
-## Why PocketPal AI?
+## Why ROMA AI?
 
-Most AI apps are a thin window onto someone else's server — every message you type gets shipped off, logged, and analyzed somewhere you can't see. PocketPal flips that around: **the AI lives on your phone, and your conversations stay on it unless you choose an online feature.**
+Most AI apps are a thin window onto someone else's server — every message you type gets shipped off, logged, and analyzed somewhere you can't see. ROMA AI flips that around: **the AI lives on your phone, and your conversations stay on it unless you choose an online feature.**
 
 - **🔒 Private by default** — every prompt, response, and document stays on your device unless you turn on an online feature such as web search or a remote server.
 - **✈️ Works offline** — download a model once and it just works, with no connection and no account. On a plane, on a trail, anywhere.

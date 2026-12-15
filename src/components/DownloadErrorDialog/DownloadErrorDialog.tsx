@@ -60,10 +60,7 @@ export const DownloadErrorDialog: React.FC<DownloadErrorDialogProps> = ({
     }
 
     if (error.code === 'authentication') {
-      if (error.message?.includes('Token is missing')) {
-        return 'noToken';
-      }
-      return 'unauthorized';
+      return hfStore.isTokenPresent ? 'unauthorized' : 'noToken';
     } else if (error.code === 'authorization') {
       return 'forbidden';
     } else if (error.code === 'server') {

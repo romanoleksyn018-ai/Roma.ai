@@ -204,6 +204,7 @@ const tapNotificationStop = () =>
 
 // Import after mocks
 import {TTSStore} from '../TTSStore';
+import {uiStore} from '../UIStore';
 import type {Voice} from '../../services/tts';
 import {ttsRuntime} from '../../services/tts';
 import {chatSessionStore} from '../ChatSessionStore';
@@ -1405,10 +1406,11 @@ describe('TTSStore', () => {
 
       const {played} = await startPlaying(store);
       expect(mockHoldSpeechService).toHaveBeenCalledTimes(1);
+      const copy = uiStore.l10n.voiceAndSpeech;
       expect(mockHoldSpeechService).toHaveBeenCalledWith({
-        title: 'PocketPal is speaking',
-        stopLabel: 'Stop',
-        channelName: 'Speech',
+        title: copy.speakingNotificationTitle,
+        stopLabel: copy.speakingNotificationStop,
+        channelName: copy.speakingNotificationChannel,
       });
       expect(mockReleaseSpeechService).not.toHaveBeenCalled();
 

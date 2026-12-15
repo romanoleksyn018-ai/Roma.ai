@@ -57,6 +57,9 @@ describe('DownloadErrorDialog', () => {
   });
 
   it('renders authentication error correctly when no token is present', () => {
+    hfStore.hfToken = null;
+    hfStore.useHfToken = false;
+
     const error: ErrorState = createErrorState(
       new Error('Client error: 401'),
       'download',
