@@ -4,7 +4,6 @@ import {render, fireEvent} from '../../../../jest/test-utils';
 import {ErrorSnackbar} from '../ErrorSnackbar';
 import {ErrorState, NetworkError, ServerError} from '../../../utils/errors';
 import {createErrorState} from '../../../utils/errors';
-import {l10n} from '../../../locales';
 
 describe('ErrorSnackbar', () => {
   const mockDismiss = jest.fn();
@@ -50,7 +49,7 @@ describe('ErrorSnackbar', () => {
     expect(getByTestId('icon-key-alert')).toBeTruthy();
 
     // Check that the error message is displayed
-    expect(getByText(l10n.en.errors.hfAuthenticationError)).toBeTruthy();
+    expect(getByText(error.message)).toBeTruthy();
 
     // Check that the "Add Token" action is available for HF auth errors
     const addTokenButton = getByText('Add Token');

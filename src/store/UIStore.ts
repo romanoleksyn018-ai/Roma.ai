@@ -38,8 +38,8 @@ export class UIStore {
   colorScheme: 'light' | 'dark' =
     Appearance.getColorScheme() === 'dark' ? 'dark' : 'light';
 
-  // Current selected language (default to English)
-  _language: AvailableLanguage = 'en';
+  // Current selected language (default to Ukrainian for new installs)
+  _language: AvailableLanguage = 'uk';
 
   // List of supported languages (derived from locales registry)
   get supportedLanguages(): readonly AvailableLanguage[] {
@@ -156,9 +156,9 @@ export class UIStore {
     });
   }
   get language() {
-    // If the language is not in l10n, return 'en'
+    // If the language is not in l10n, return the Ukrainian default
     // This can happen when the app removes a language from l10n
-    return this._language in l10n ? this._language : 'en';
+    return this._language in l10n ? this._language : 'uk';
   }
 
   get l10n() {
